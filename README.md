@@ -1,4 +1,4 @@
-﻿# Hi, I'm Mika Odell
+# Hi, I'm Mika Odell
 
 **Software Engineer · Cyber Security Student (Laurea UAS) · Founder @ [Kaira Systems](https://github.com/kairasystems)**
 
@@ -19,7 +19,7 @@ AI coding agents are powerful force multipliers — **only when wrapped in hard 
 
 ## Featured Open Source
 
-- **[`kairasystems/priima-kit`](https://github.com/kairasystems/priima-kit)** *(MIT · v1.2.1)* — Deterministic anti-cheating guardrails (`command-guard.mjs`, `floor-guard.mjs`), read-only cross-family review runner (`second-opinion.mjs`), 11 skills, and 4 fresh-context subagents for Google Antigravity. Zero npm dependencies, verified on Ubuntu & Windows CI.
+- **[`kairasystems/kaira-kit`](https://github.com/kairasystems/kaira-kit)** *(MIT)* — Deterministic anti-cheating guardrails (`command-guard.mjs`, `floor-guard.mjs`), read-only cross-family review runner (`second-opinion.mjs`), 12 skills, and 4 fresh-context subagents for Google Antigravity. Zero npm dependencies, verified on Ubuntu & Windows CI.
 
 ## Current R&D at [Kaira Systems](https://github.com/kairasystems) *(Stealth)*
 
