@@ -17,9 +17,13 @@ AI coding agents are powerful force multipliers — **only when wrapped in hard 
 
 ---
 
-## Featured Open Source
+## Featured Open Source — Kaira Engineering Kit
 
-- **[`kairasystems/kaira-kit`](https://github.com/kairasystems/kaira-kit)** *(MIT)* — Deterministic anti-cheating guardrails (`command-guard.mjs`, `floor-guard.mjs`), read-only cross-family review runner (`second-opinion.mjs`), 12 skills, and 4 fresh-context subagents for Google Antigravity. Zero npm dependencies, verified on Ubuntu & Windows CI.
+The **Kaira Engineering Kit** is a suite of zero-dependency, deterministic tools for AI-assisted software engineering, security auditing, and documentation governance:
+
+- **[`kairasystems/kaira-kit`](https://github.com/kairasystems/kaira-kit)** *(MIT · v2.1.0)* — Flagship deterministic engineering kit for AI-assisted development: quote-aware `PreToolUse` shell guard (`command-guard.mjs`), diff-scoped anti-cheating & path-leak gate (`floor-guard.mjs`), read-only cross-family review runner (`second-opinion.mjs`), memory audit (`memory-audit.mjs`), 12 on-demand skills, and 4 fresh-context subagents for Google Antigravity. Zero npm dependencies, verified on Ubuntu & Windows CI.
+- **[`kairasystems/kaira-audit`](https://github.com/kairasystems/kaira-audit)** *(MIT · v1.0.1)* — Deterministic, secret-safe, graph-backed SARIF v2.1.0 security and architecture audit workbench CLI and read-only localhost viewer with zero runtime dependencies.
+- **[`kairasystems/kaira-doc`](https://github.com/kairasystems/kaira-doc)** *(MIT · v0.2.0)* — Deterministic documentation, archiving ADR, repository & licensing governance, and opt-in EU CRA / SOC 2 verification suite pairing a zero-dependency `doc-guard` CLI with progressive-disclosure `agentskills.io` workflows.
 
 ## Current R&D at [Kaira Systems](https://github.com/kairasystems) *(Stealth)*
 
@@ -35,4 +39,4 @@ AI coding agents are powerful force multipliers — **only when wrapped in hard 
 
 ---
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/mikaodell/) · [Kaira Systems on GitHub](https://github.com/kairasystems) · [Kaira Systems on LinkedIn](https://www.linkedin.com/company/kairasystems/)
+**Connect:** [kairasystems.fi](https://kairasystems.fi) · [LinkedIn](https://www.linkedin.com/in/mikaodell/) · [Kaira Systems on GitHub](https://github.com/kairasystems) · [Kaira Systems on LinkedIn](https://www.linkedin.com/company/kairasystems/)
